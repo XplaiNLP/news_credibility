@@ -1,0 +1,353 @@
+CROSS-DATASET GOLD LABEL CORRELATION ANALYSIS
+================================================================================
+Analysis started: 2026-02-03 17:19:11
+Total outlets in dataset: 47
+  German outlets: 20
+  USA outlets: 27
+
+COMPARISON LOGIC (by country):
+  GERMAN outlets:
+    - MBFC Bias vs. Medienkompass Bias
+    - MBFC Factual vs. Medienkompass Quality
+  USA outlets:
+    - MBFC Bias vs. AllSides Bias
+    - MBFC Factual vs. YouGov Trustworthiness
+
+DATASET OVERVIEW
+================================================================================
+
+Outlets per source:
+  MBFC: 47
+  AllSides: 27
+  Medienkompass: 20
+  YouGov: 27
+
+Reference columns (MBFC):
+  Bias: mbfc_bias_numerical_rescaled
+  Factual reporting: mbfc_factual_reporting_numerical_rescaled
+
+Comparison columns by category:
+  AllSides Bias: 3 columns
+  Medienkompass Bias: 8 columns
+  Medienkompass Quality: 8 columns
+  YouGov Trustworthiness: 4 columns
+
+================================================================================
+CORRELATION ANALYSIS: GERMANY - BIAS
+================================================================================
+
+Country: GERMANY
+Reference column: mbfc_bias_numerical_rescaled
+Number of outlets: 20
+Number of comparisons: 8
+Bonferroni threshold: α = 0.05/8 = 0.006250
+
+--------------------------------------------------------------------------------
+ALL CORRELATIONS (sorted by |ρ|)
+--------------------------------------------------------------------------------
+Comparison Column                                  Category                  N     ρ        p          p_Bonf     Sig     
+--------------------------------------------------------------------------------
+medienkompass_agree_Leitmedien_bias_rescaled       Medienkompass_Bias        20     0.9376  <0.0001    <0.0001    ✓/✓     
+medienkompass_critical_Leitmedien_bias_rescaled    Medienkompass_Bias        20     0.9376  <0.0001    <0.0001    ✓/✓     
+medienkompass_average_bias_rescaled                Medienkompass_Bias        20     0.9373  <0.0001    <0.0001    ✓/✓     
+medienkompass_conservative_left_bias_rescaled      Medienkompass_Bias        20     0.9364  <0.0001    <0.0001    ✓/✓     
+medienkompass_liberal_left_bias_rescaled           Medienkompass_Bias        20     0.9331  <0.0001    <0.0001    ✓/✓     
+medienkompass_liberal_right_bias_rescaled          Medienkompass_Bias        20     0.9218  <0.0001    <0.0001    ✓/✓     
+medienkompass_conservative_right_bias_rescaled     Medienkompass_Bias        20     0.9155  <0.0001    <0.0001    ✓/✓     
+medienkompass_reject_Leitmedien_bias_rescaled      Medienkompass_Bias        20     0.8924  <0.0001    <0.0001    ✓/✓     
+
+Note: Sig shows uncorrected/Bonferroni-adjusted significance (✓ = p<0.05)
+
+--------------------------------------------------------------------------------
+SUMMARY BY CATEGORY
+--------------------------------------------------------------------------------
+
+Medienkompass_Bias:
+  Number of comparisons: 8
+  Mean ρ: 0.9265
+  Median ρ: 0.9347
+  Range: [0.8924, 0.9376]
+  Std dev: 0.0151
+  Significant (uncorrected, α=0.05): 8/8
+  Significant (Bonferroni, α=0.006250): 8/8
+
+--------------------------------------------------------------------------------
+TOP 5 STRONGEST CORRELATIONS
+--------------------------------------------------------------------------------
+
+1. medienkompass_agree_Leitmedien_bias_rescaled
+   Category: Medienkompass_Bias
+   Spearman ρ: 0.9376
+   P-value (uncorrected): <0.0001 ***
+   P-value (Bonferroni): <0.0001 ***
+   Outlets: 20
+
+2. medienkompass_critical_Leitmedien_bias_rescaled
+   Category: Medienkompass_Bias
+   Spearman ρ: 0.9376
+   P-value (uncorrected): <0.0001 ***
+   P-value (Bonferroni): <0.0001 ***
+   Outlets: 20
+
+3. medienkompass_average_bias_rescaled
+   Category: Medienkompass_Bias
+   Spearman ρ: 0.9373
+   P-value (uncorrected): <0.0001 ***
+   P-value (Bonferroni): <0.0001 ***
+   Outlets: 20
+
+4. medienkompass_conservative_left_bias_rescaled
+   Category: Medienkompass_Bias
+   Spearman ρ: 0.9364
+   P-value (uncorrected): <0.0001 ***
+   P-value (Bonferroni): <0.0001 ***
+   Outlets: 20
+
+5. medienkompass_liberal_left_bias_rescaled
+   Category: Medienkompass_Bias
+   Spearman ρ: 0.9331
+   P-value (uncorrected): <0.0001 ***
+   P-value (Bonferroni): <0.0001 ***
+   Outlets: 20
+
+================================================================================
+CORRELATION ANALYSIS: GERMANY - FACTUAL
+================================================================================
+
+Country: GERMANY
+Reference column: mbfc_factual_reporting_numerical_rescaled
+Number of outlets: 20
+Number of comparisons: 8
+Bonferroni threshold: α = 0.05/8 = 0.006250
+
+--------------------------------------------------------------------------------
+ALL CORRELATIONS (sorted by |ρ|)
+--------------------------------------------------------------------------------
+Comparison Column                                  Category                  N     ρ        p          p_Bonf     Sig     
+--------------------------------------------------------------------------------
+medienkompass_agree_Leitmedien_quality_rescaled    Medienkompass_Quality     20     0.8560  <0.0001    <0.0001    ✓/✓     
+medienkompass_liberal_left_quality_rescaled        Medienkompass_Quality     20     0.8245  <0.0001    <0.0001    ✓/✓     
+medienkompass_average_quality_rescaled             Medienkompass_Quality     20     0.7662  <0.0001    0.0007     ✓/✓     
+medienkompass_critical_Leitmedien_quality_rescal   Medienkompass_Quality     20     0.6912  0.0007     0.0059     ✓/✓     
+medienkompass_conservative_left_quality_rescaled   Medienkompass_Quality     20     0.6560  0.0017     0.0135     ✓/✓     
+medienkompass_liberal_right_quality_rescaled       Medienkompass_Quality     20     0.6224  0.0034     0.0271     ✓/✓     
+medienkompass_conservative_right_quality_rescale   Medienkompass_Quality     20     0.3959  0.0840     0.6717      /      
+medienkompass_reject_Leitmedien_quality_rescaled   Medienkompass_Quality     20    -0.0775  0.7453     1.0000      /      
+
+Note: Sig shows uncorrected/Bonferroni-adjusted significance (✓ = p<0.05)
+
+--------------------------------------------------------------------------------
+SUMMARY BY CATEGORY
+--------------------------------------------------------------------------------
+
+Medienkompass_Quality:
+  Number of comparisons: 8
+  Mean ρ: 0.5918
+  Median ρ: 0.6736
+  Range: [-0.0775, 0.8560]
+  Std dev: 0.2863
+  Significant (uncorrected, α=0.05): 6/8
+  Significant (Bonferroni, α=0.006250): 6/8
+
+--------------------------------------------------------------------------------
+TOP 5 STRONGEST CORRELATIONS
+--------------------------------------------------------------------------------
+
+1. medienkompass_agree_Leitmedien_quality_rescaled
+   Category: Medienkompass_Quality
+   Spearman ρ: 0.8560
+   P-value (uncorrected): <0.0001 ***
+   P-value (Bonferroni): <0.0001 ***
+   Outlets: 20
+
+2. medienkompass_liberal_left_quality_rescaled
+   Category: Medienkompass_Quality
+   Spearman ρ: 0.8245
+   P-value (uncorrected): <0.0001 ***
+   P-value (Bonferroni): <0.0001 ***
+   Outlets: 20
+
+3. medienkompass_average_quality_rescaled
+   Category: Medienkompass_Quality
+   Spearman ρ: 0.7662
+   P-value (uncorrected): <0.0001 ***
+   P-value (Bonferroni): 0.0007 ***
+   Outlets: 20
+
+4. medienkompass_critical_Leitmedien_quality_rescaled
+   Category: Medienkompass_Quality
+   Spearman ρ: 0.6912
+   P-value (uncorrected): 0.0007 ***
+   P-value (Bonferroni): 0.0059 ***
+   Outlets: 20
+
+5. medienkompass_conservative_left_quality_rescaled
+   Category: Medienkompass_Quality
+   Spearman ρ: 0.6560
+   P-value (uncorrected): 0.0017 ***
+   P-value (Bonferroni): 0.0135 ***
+   Outlets: 20
+
+================================================================================
+CORRELATION ANALYSIS: USA - BIAS
+================================================================================
+
+Country: USA
+Reference column: mbfc_bias_numerical_rescaled
+Number of outlets: 27
+Number of comparisons: 3
+Bonferroni threshold: α = 0.05/3 = 0.016667
+
+--------------------------------------------------------------------------------
+ALL CORRELATIONS (sorted by |ρ|)
+--------------------------------------------------------------------------------
+Comparison Column                                  Category                  N     ρ        p          p_Bonf     Sig     
+--------------------------------------------------------------------------------
+allsides_bias_acc_Dem_numerical_rescaled           AllSides_Bias             27     0.8584  <0.0001    <0.0001    ✓/✓     
+allsides_bias_acc_Ind_numerical_rescaled           AllSides_Bias             27     0.8484  <0.0001    <0.0001    ✓/✓     
+allsides_bias_acc_Rep_numerical_rescaled           AllSides_Bias             27     0.7523  <0.0001    <0.0001    ✓/✓     
+
+Note: Sig shows uncorrected/Bonferroni-adjusted significance (✓ = p<0.05)
+
+--------------------------------------------------------------------------------
+SUMMARY BY CATEGORY
+--------------------------------------------------------------------------------
+
+AllSides_Bias:
+  Number of comparisons: 3
+  Mean ρ: 0.8197
+  Median ρ: 0.8484
+  Range: [0.7523, 0.8584]
+  Std dev: 0.0478
+  Significant (uncorrected, α=0.05): 3/3
+  Significant (Bonferroni, α=0.016667): 3/3
+
+--------------------------------------------------------------------------------
+TOP 5 STRONGEST CORRELATIONS
+--------------------------------------------------------------------------------
+
+1. allsides_bias_acc_Dem_numerical_rescaled
+   Category: AllSides_Bias
+   Spearman ρ: 0.8584
+   P-value (uncorrected): <0.0001 ***
+   P-value (Bonferroni): <0.0001 ***
+   Outlets: 27
+
+2. allsides_bias_acc_Ind_numerical_rescaled
+   Category: AllSides_Bias
+   Spearman ρ: 0.8484
+   P-value (uncorrected): <0.0001 ***
+   P-value (Bonferroni): <0.0001 ***
+   Outlets: 27
+
+3. allsides_bias_acc_Rep_numerical_rescaled
+   Category: AllSides_Bias
+   Spearman ρ: 0.7523
+   P-value (uncorrected): <0.0001 ***
+   P-value (Bonferroni): <0.0001 ***
+   Outlets: 27
+
+================================================================================
+CORRELATION ANALYSIS: USA - FACTUAL
+================================================================================
+
+Country: USA
+Reference column: mbfc_factual_reporting_numerical_rescaled
+Number of outlets: 27
+Number of comparisons: 4
+Bonferroni threshold: α = 0.05/4 = 0.012500
+
+--------------------------------------------------------------------------------
+ALL CORRELATIONS (sorted by |ρ|)
+--------------------------------------------------------------------------------
+Comparison Column                                  Category                  N     ρ        p          p_Bonf     Sig     
+--------------------------------------------------------------------------------
+yougov_Ind_vector_expected_value                   YouGov_Trustworthiness    27     0.7719  <0.0001    <0.0001    ✓/✓     
+yougov_Dem_vector_expected_value                   YouGov_Trustworthiness    27     0.7176  <0.0001    0.0001     ✓/✓     
+yougov_Total_vector_expected_value                 YouGov_Trustworthiness    27     0.7021  <0.0001    0.0002     ✓/✓     
+yougov_Rep_vector_expected_value                   YouGov_Trustworthiness    27    -0.4682  0.0138     0.0551     ✓/      
+
+Note: Sig shows uncorrected/Bonferroni-adjusted significance (✓ = p<0.05)
+
+--------------------------------------------------------------------------------
+SUMMARY BY CATEGORY
+--------------------------------------------------------------------------------
+
+YouGov_Trustworthiness:
+  Number of comparisons: 4
+  Mean ρ: 0.4308
+  Median ρ: 0.7098
+  Range: [-0.4682, 0.7719]
+  Std dev: 0.5197
+  Significant (uncorrected, α=0.05): 4/4
+  Significant (Bonferroni, α=0.012500): 3/4
+
+--------------------------------------------------------------------------------
+TOP 5 STRONGEST CORRELATIONS
+--------------------------------------------------------------------------------
+
+1. yougov_Ind_vector_expected_value
+   Category: YouGov_Trustworthiness
+   Spearman ρ: 0.7719
+   P-value (uncorrected): <0.0001 ***
+   P-value (Bonferroni): <0.0001 ***
+   Outlets: 27
+
+2. yougov_Dem_vector_expected_value
+   Category: YouGov_Trustworthiness
+   Spearman ρ: 0.7176
+   P-value (uncorrected): <0.0001 ***
+   P-value (Bonferroni): 0.0001 ***
+   Outlets: 27
+
+3. yougov_Total_vector_expected_value
+   Category: YouGov_Trustworthiness
+   Spearman ρ: 0.7021
+   P-value (uncorrected): <0.0001 ***
+   P-value (Bonferroni): 0.0002 ***
+   Outlets: 27
+
+4. yougov_Rep_vector_expected_value
+   Category: YouGov_Trustworthiness
+   Spearman ρ: -0.4682
+   P-value (uncorrected): 0.0138 ***
+   P-value (Bonferroni): 0.0551 
+   Outlets: 27
+
+================================================================================
+OVERALL SUMMARY
+================================================================================
+
+GERMANY - BIAS:
+  Strongest correlation: medienkompass_agree_Leitmedien_bias_rescaled
+    Category: Medienkompass_Bias
+    ρ = 0.9376, p = 0.000000
+    Significant (Bonferroni): YES
+  Total significant (uncorrected): 8/8
+  Total significant (Bonferroni): 8/8
+
+GERMANY - FACTUAL:
+  Strongest correlation: medienkompass_agree_Leitmedien_quality_rescaled
+    Category: Medienkompass_Quality
+    ρ = 0.8560, p = 0.000001
+    Significant (Bonferroni): YES
+  Total significant (uncorrected): 6/8
+  Total significant (Bonferroni): 6/8
+
+USA - BIAS:
+  Strongest correlation: allsides_bias_acc_Dem_numerical_rescaled
+    Category: AllSides_Bias
+    ρ = 0.8584, p = 0.000000
+    Significant (Bonferroni): YES
+  Total significant (uncorrected): 3/3
+  Total significant (Bonferroni): 3/3
+
+USA - FACTUAL:
+  Strongest correlation: yougov_Ind_vector_expected_value
+    Category: YouGov_Trustworthiness
+    ρ = 0.7719, p = 0.000002
+    Significant (Bonferroni): YES
+  Total significant (uncorrected): 4/4
+  Total significant (Bonferroni): 3/4
+
+Analysis completed: 2026-02-03 17:19:11
